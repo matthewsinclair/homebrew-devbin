@@ -2,8 +2,8 @@
 # below and the commit it names: edit the template, not this file, which the
 # next render replaces.
 #   template  packaging/homebrew/devbin.rb
-#   tag       v0.1.36
-#   commit    9eea0d28b2882cfbae7bdfe9b37fc28a547977d5
+#   tag       v0.1.37
+#   commit    b93a3878c0d1be50a8bb25152afc79134944f5c2
 class Devbin < Formula
   desc "Dev launcher framework that projects vendor as bin/devbin"
   homepage "https://github.com/matthewsinclair/devbin"
@@ -12,8 +12,8 @@ class Devbin < Formula
   # The tag below names the release commit there, and render reads the revision
   # from that tag in the checkout that cut it.
   url "https://github.com/matthewsinclair/devbin.git",
-      tag:      "v0.1.36",
-      revision: "9eea0d28b2882cfbae7bdfe9b37fc28a547977d5"
+      tag:      "v0.1.37",
+      revision: "b93a3878c0d1be50a8bb25152afc79134944f5c2"
   license "MIT"
 
   # devbin refuses macOS's own bash, 3.2, and runs on bash 5 or later, so on
@@ -99,9 +99,9 @@ class Devbin < Formula
       DEVBIN_INSTALL_PREFIX or the link ~/.local/bin/devbin names another tree.
       bin/devbin doctor, run in a project, says which install it reads and why.
 
-      A maintainer with a dev checkout or an opt install of devbin chooses
-      between them and this install with devbin use (devbin use brew returns
-      to this one).
+      A maintainer with a dev checkout or an opt install of devbin switches
+      to it with bin/devbin use dev or bin/devbin use opt, run in the devbin
+      checkout, and back to this install with devbin use brew.
 
       devbin's own install and upgrade refuse to write into this install.
       Update it with:
