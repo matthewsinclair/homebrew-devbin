@@ -2,8 +2,8 @@
 # below and the commit it names: edit the template, not this file, which the
 # next render replaces.
 #   template  packaging/homebrew/devbin.rb
-#   tag       v0.1.38
-#   commit    56fabd9944e7328cf93cfbca419d95ce13510d5e
+#   tag       v0.1.39
+#   commit    19c2e5b732c3ef9849d473eff5a121f403ed7c4c
 class Devbin < Formula
   desc "Dev launcher framework that projects vendor as bin/devbin"
   homepage "https://github.com/matthewsinclair/devbin"
@@ -12,8 +12,8 @@ class Devbin < Formula
   # The tag below names the release commit there, and render reads the revision
   # from that tag in the checkout that cut it.
   url "https://github.com/matthewsinclair/devbin.git",
-      tag:      "v0.1.38",
-      revision: "56fabd9944e7328cf93cfbca419d95ce13510d5e"
+      tag:      "v0.1.39",
+      revision: "19c2e5b732c3ef9849d473eff5a121f403ed7c4c"
   license "MIT"
 
   # devbin refuses macOS's own bash, 3.2, and runs on bash 5 or later, so on
